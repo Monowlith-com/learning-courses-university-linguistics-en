@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc"><title id="title">Linguistic sign and context</title><desc id="desc">Form and meaning are connected by convention; context affects interpretation.</desc><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#52616d"/></marker></defs><rect width="960" height="600" fill="#fff"/>
+<text x="480" y="62" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#20252b">Linguistic sign and context</text>
+<line x1="55" y1="85" x2="905" y2="85" stroke="#bfc4c7" stroke-width="2"/>
+<rect x="90" y="200" width="280" height="96" rx="9" fill="#ffffff" stroke="#81919d" stroke-width="2"/>
+<text x="230.0" y="257" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#20252b">Form / sign</text>
+<rect x="590" y="200" width="280" height="96" rx="9" fill="#ffffff" stroke="#81919d" stroke-width="2"/>
+<text x="730.0" y="257" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#20252b">Meaning</text>
+<rect x="340" y="395" width="280" height="96" rx="9" fill="#ffffff" stroke="#81919d" stroke-width="2"/>
+<text x="480.0" y="452" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#20252b">Context</text>
+<line x1="370" y1="248" x2="590" y2="248" stroke="#52616d" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="480" y="229" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="normal" text-anchor="middle" fill="#20252b">Convention</text>
+<line x1="480" y1="395" x2="680" y2="299" stroke="#52616d" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="600" y="355" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#20252b">Interpretation</text>
+</svg>

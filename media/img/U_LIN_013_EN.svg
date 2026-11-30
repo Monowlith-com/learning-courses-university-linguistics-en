@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc"><title id="title">Morphological segmentation</title><desc id="desc">Three components of the constructed form nalumaki with possessive, root and plural functions.</desc><rect width="960" height="600" fill="#fff"/>
+<text x="480" y="61" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#20252b">Morphological segmentation</text>
+<line x1="55" y1="85" x2="905" y2="85" stroke="#83909a" stroke-width="2.5"/>
+<rect x="65" y="145" width="270" height="100" rx="8" fill="#f1f3f4" stroke="#83909a" stroke-width="2"/>
+<text x="200.0" y="207.58" font-family="DejaVu Sans, sans-serif" font-size="37" font-weight="normal" text-anchor="middle" fill="#20252b">na-</text>
+<rect x="345" y="145" width="270" height="100" rx="8" fill="#f1f3f4" stroke="#83909a" stroke-width="2"/>
+<text x="480.0" y="207.58" font-family="DejaVu Sans, sans-serif" font-size="37" font-weight="normal" text-anchor="middle" fill="#20252b">luma</text>
+<rect x="625" y="145" width="270" height="100" rx="8" fill="#f1f3f4" stroke="#83909a" stroke-width="2"/>
+<text x="760.0" y="207.58" font-family="DejaVu Sans, sans-serif" font-size="37" font-weight="normal" text-anchor="middle" fill="#20252b">-ki</text>
+<line x1="200" y1="245" x2="480" y2="315" stroke="#83909a" stroke-width="2.5"/>
+<line x1="480" y1="245" x2="480" y2="315" stroke="#83909a" stroke-width="2.5"/>
+<line x1="760" y1="245" x2="480" y2="315" stroke="#83909a" stroke-width="2.5"/>
+<rect x="160" y="315" width="640" height="76" rx="8" fill="#fff" stroke="#83909a" stroke-width="2"/>
+<text x="480.0" y="361.84" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#20252b">1SG.POSS · basket · PL</text>
+<line x1="480" y1="391" x2="480" y2="445" stroke="#83909a" stroke-width="2.5"/>
+<rect x="220" y="445" width="520" height="78" rx="8" fill="#f1f3f4" stroke="#83909a" stroke-width="2"/>
+<text x="480.0" y="493.52" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="normal" text-anchor="middle" fill="#20252b">my baskets</text>
+</svg>

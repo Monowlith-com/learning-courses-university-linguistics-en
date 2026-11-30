@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc"><title id="title">Regular plural allomorphs</title><desc id="desc">Three regular English plural realisations conditioned by the stem’s sound environment.</desc><rect width="960" height="600" fill="#fff"/>
+<text x="480" y="61" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#20252b">Regular plural allomorphs</text>
+<line x1="55" y1="85" x2="905" y2="85" stroke="#83909a" stroke-width="2.5"/>
+<rect x="330" y="115" width="300" height="65" rx="8" fill="#f1f3f4" stroke="#83909a" stroke-width="2"/>
+<text x="480.0" y="158.38" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="normal" text-anchor="middle" fill="#20252b">PL</text>
+
+<line x1="480" y1="180" x2="480" y2="205" stroke="#83909a" stroke-width="2.5"/><line x1="80" y1="205" x2="480" y2="205" stroke="#83909a" stroke-width="2.5"/><line x1="80" y1="205" x2="80" y2="449" stroke="#83909a" stroke-width="2.5"/><line x1="80" y1="269" x2="110" y2="269" stroke="#83909a" stroke-width="2.5"/><line x1="80" y1="359" x2="110" y2="359" stroke="#83909a" stroke-width="2.5"/><line x1="80" y1="449" x2="110" y2="449" stroke="#83909a" stroke-width="2.5"/><rect x="110" y="235" width="740" height="68" rx="8" fill="#fff" stroke="#83909a" stroke-width="2"/>
+<text x="480.0" y="277.84" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#20252b">voiceless nonsibilant: [s]</text>
+
+<rect x="110" y="325" width="740" height="68" rx="8" fill="#fff" stroke="#83909a" stroke-width="2"/>
+<text x="480.0" y="367.84" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#20252b">voiced nonsibilant: [z]</text>
+
+<rect x="110" y="415" width="740" height="68" rx="8" fill="#fff" stroke="#83909a" stroke-width="2"/>
+<text x="480.0" y="457.84" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#20252b">sibilant: [ɪz] / [əz]</text>
+<text x="480" y="565" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#20252b">lips · ribs · dishes</text>
+</svg>
